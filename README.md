@@ -84,3 +84,7 @@ See [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Tags
 #wikidata #knowledge #facts #common-query #openstreetmap
+
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
