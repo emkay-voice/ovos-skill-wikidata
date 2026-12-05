@@ -1,0 +1,3 @@
+hvem er [den nåværende] (statsminister|statsministeren|premierminister|premierministeren|kansler|kansleren|ordfører|ordføreren|regjeringssjef|regjeringssjefen) (i|for) {entity}
+hvem er {entity}s (statsminister|premierminister|kansler|ordfører|regjeringssjef)
+hvem leder regjeringen i {entity}
