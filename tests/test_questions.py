@@ -124,7 +124,7 @@ def test_other_questions_are_left_alone(utterance):
 def test_language_falls_back_to_the_same_language():
     assert load_locale(ROOT, "de-AT").folder.endswith("de-de")
     assert load_locale(ROOT, "pt-BR").folder.endswith("pt-br")
-    assert load_locale(ROOT, "sv-SE") is None
+    assert load_locale(ROOT, "fi-FI") is None
 
 
 def test_lists_are_joined_in_the_language():
