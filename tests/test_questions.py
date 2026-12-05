@@ -74,6 +74,21 @@ CASES = {
     "ca-es": [("quina és la capital de frança", "capital", "frança")],
     "gl-es": [("cal é a capital de francia", "capital", "francia")],
     "eu-es": [("non dago bilbo", "location", "bilbo")],
+    # Swedish and Norwegian Bokmål are machine translated (emkay-voice/design#3)
+    "sv-se": [
+        ("vem är statsminister i sverige", "head_of_government", "sverige"),
+        ("vad är huvudstaden i frankrike", "capital", "frankrike"),
+        ("var ligger eiffeltornet", "location", "eiffeltornet"),
+        ("hur gammal är ulf kristersson", "age", "ulf kristersson"),
+        ("hur många invånare har göteborg", "population", "göteborg"),
+    ],
+    "nb-no": [
+        ("hvem er statsminister i norge", "head_of_government", "norge"),
+        ("hva er hovedstaden i frankrike", "capital", "frankrike"),
+        ("hvor ligger eiffeltårnet", "location", "eiffeltårnet"),
+        ("hvem er kongen i norge", "head_of_state", "norge"),
+        ("hvor mange innbyggere har bergen", "population", "bergen"),
+    ],
 }
 
 

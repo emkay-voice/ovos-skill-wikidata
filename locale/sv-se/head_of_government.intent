@@ -1,0 +1,3 @@
+vem är [den nuvarande] (statsminister|statsministern|premiärminister|premiärministern|förbundskansler|förbundskanslern|borgmästare|borgmästaren|regeringschef|regeringschefen) (i|för) {entity}
+vem är {entity}s (statsminister|premiärminister|förbundskansler|borgmästare|regeringschef)
+vem leder regeringen i {entity}
