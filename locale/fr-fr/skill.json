@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-wikidata.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-wikidata",
+  "package_name": "ovos-skill-wikidata",
+  "pip_spec": "ovos-skill-wikidata",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-wikidata/main/icon.png",
+  "name": "Wikidata",
+  "description": "Des faits courts et à jour tirés de Wikidata : qui dirige un pays, les capitales, la population, les anniversaires, où se trouvent les lieux.",
+  "examples": [
+    "où est la tour eiffel",
+    "quel âge a mette frederiksen",
+    "combien d'habitants compte le danemark"
+  ],
+  "tags": [
+    "savoir",
+    "faits",
+    "wikidata",
+    "information"
+  ]
+}

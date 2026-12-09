@@ -1,0 +1,21 @@
+{
+  "skill_id": "ovos-skill-wikidata.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-wikidata",
+  "package_name": "ovos-skill-wikidata",
+  "pip_spec": "ovos-skill-wikidata",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-wikidata/main/icon.png",
+  "name": "Wikidata",
+  "description": "Wikidatako datu labur eta eguneratuak: nork gobernatzen duen herrialde bat, hiriburuak, biztanleria, urtebetetzeak, non dauden lekuak.",
+  "examples": [
+    "non dago eiffel dorrea",
+    "zenbat biztanle bizi dira danimarkan"
+  ],
+  "tags": [
+    "jakintza",
+    "datuak",
+    "wikidata",
+    "information"
+  ]
+}

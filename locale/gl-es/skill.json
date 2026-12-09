@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-wikidata.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-wikidata",
+  "package_name": "ovos-skill-wikidata",
+  "pip_spec": "ovos-skill-wikidata",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-wikidata/main/icon.png",
+  "name": "Wikidata",
+  "description": "Datos breves e actuais de Wikidata: quen goberna un país, capitais, poboación, aniversarios, onde están os lugares.",
+  "examples": [
+    "onde está a torre eiffel",
+    "cantos anos ten mette frederiksen",
+    "cantos habitantes ten dinamarca"
+  ],
+  "tags": [
+    "coñecemento",
+    "datos",
+    "wikidata",
+    "information"
+  ]
+}
