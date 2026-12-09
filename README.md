@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#2A6EBB' width='50' height='50' style='vertical-align:bottom'/> Wikidata
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-wikidata/main/icon.png' card_color='#2A6EBB' width='50' height='50' style='vertical-align:bottom'/> Wikidata
 
 Short, current facts from [Wikidata](https://www.wikidata.org): who leads a
 country, capitals, population, birthdays and ages, where places are. One
@@ -77,7 +77,7 @@ pip install ovos-skill-wikidata
 
 ## Development
 
-See [DEVELOPMENT.md](DEVELOPMENT.md).
+See [DEVELOPMENT.md](https://github.com/emkay-voice/ovos-skill-wikidata/blob/main/DEVELOPMENT.md).
 
 ## Category
 **Information**
