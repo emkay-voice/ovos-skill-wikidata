@@ -37,7 +37,7 @@ language's templates against example questions.
 
 ## Adding a language
 
-Copy `locale/en-us/` to `locale/<lang>/` and translate the templates and
+Copy `locale/en-US/` to `locale/<lang>/` and translate the templates and
 answers (`{entity}` and `{value}` stay as they are; `articles.voc` lists the
 articles that may come before a name, `and.dialog` the word for "and").
 Add a few example questions for it to `CASES`.
