@@ -109,7 +109,7 @@ def test_every_kind_has_templates_and_an_answer(lang):
 
 @pytest.mark.parametrize("lang", LANGS)
 def test_cases_cover_every_language(lang):
-    assert lang in CASES
+    assert lang.lower() in CASES
 
 
 @pytest.mark.parametrize("utterance", [
@@ -122,8 +122,8 @@ def test_other_questions_are_left_alone(utterance):
 
 
 def test_language_falls_back_to_the_same_language():
-    assert load_locale(ROOT, "de-AT").folder.endswith("de-de")
-    assert load_locale(ROOT, "pt-BR").folder.endswith("pt-br")
+    assert load_locale(ROOT, "de-AT").folder.endswith("de-DE")
+    assert load_locale(ROOT, "pt-BR").folder.endswith("pt-BR")
     assert load_locale(ROOT, "fi-FI") is None
 
 

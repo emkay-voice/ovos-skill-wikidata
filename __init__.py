@@ -104,7 +104,7 @@ class Locale:
 @lru_cache(maxsize=16)
 def load_locale(root: str, lang: str) -> Optional[Locale]:
     """The locale folder for an OVOS language ("da-DK"): the exact one, else
-    one of the same language ("pt-BR" -> pt-br, "de-AT" -> de-de)."""
+    one of the same language ("pt-br" -> pt-BR, "de-AT" -> de-DE)."""
     lang = lang.lower()
     if not os.path.isdir(root):
         return None
