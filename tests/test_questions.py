@@ -7,7 +7,10 @@ from ovos_skill_wikidata import load_locale, normalize
 from ovos_skill_wikidata.facts import KINDS
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(__file__)), "locale")
-LANGS = sorted(os.listdir(ROOT))
+#: Emkay's languages (emkay-voice/design's languages.json) have every text. Other
+#: languages come one file at a time from OVOS Localize, so they may be partial.
+LANGS = ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES", "it-IT", "nb-NO", "nl-NL",
+         "pt-BR", "pt-PT", "sv-SE"]
 
 CASES = {
     "en-us": [
